@@ -1,0 +1,172 @@
+[
+  {
+    "model": "network.product",
+    "pk": 1,
+    "fields": {
+      "name": "Smartphone",
+      "model": "X100",
+      "release_date": "2024-09-01"
+    }
+  },
+  {
+    "model": "network.product",
+    "pk": 2,
+    "fields": {
+      "name": "Laptop",
+      "model": "Pro 14",
+      "release_date": "2023-11-15"
+    }
+  },
+  {
+    "model": "network.product",
+    "pk": 3,
+    "fields": {
+      "name": "OLED TV",
+      "model": "Vision 55",
+      "release_date": "2022-06-10"
+    }
+  },
+  {
+    "model": "network.product",
+    "pk": 4,
+    "fields": {
+      "name": "Tablet",
+      "model": "Tab Air",
+      "release_date": "2024-03-20"
+    }
+  },
+  {
+    "model": "network.product",
+    "pk": 5,
+    "fields": {
+      "name": "Wireless Earbuds",
+      "model": "Beat S",
+      "release_date": "2025-02-05"
+    }
+  },
+  {
+    "model": "network.networknode",
+    "pk": 1,
+    "fields": {
+      "type": "factory",
+      "name": "ElectroPlant Ufa",
+      "email": "ufa-factory@example.com",
+      "country": "Россия",
+      "city": "Уфа",
+      "street": "Промышленная",
+      "house_number": "1",
+      "supplier": null,
+      "debt_to_supplier": "0.00",
+      "products": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "created_at": "2025-01-10T10:00:00Z"
+    }
+  },
+  {
+    "model": "network.networknode",
+    "pk": 2,
+    "fields": {
+      "type": "factory",
+      "name": "Moscow Components",
+      "email": "msk-factory@example.com",
+      "country": "Россия",
+      "city": "Москва",
+      "street": "Заводская",
+      "house_number": "5к2",
+      "supplier": null,
+      "debt_to_supplier": "0.00",
+      "products": [
+        1,
+        3
+      ],
+      "created_at": "2025-01-11T10:00:00Z"
+    }
+  },
+  {
+    "model": "network.networknode",
+    "pk": 3,
+    "fields": {
+      "type": "retail",
+      "name": "Retail Chain Volga",
+      "email": "volga-retail@example.com",
+      "country": "Россия",
+      "city": "Нижний Новгород",
+      "street": "Центральная",
+      "house_number": "10",
+      "supplier": 1,
+      "debt_to_supplier": "250000.50",
+      "products": [
+        1,
+        2,
+        5
+      ],
+      "created_at": "2025-01-12T10:00:00Z"
+    }
+  },
+  {
+    "model": "network.networknode",
+    "pk": 4,
+    "fields": {
+      "type": "retail",
+      "name": "ElectroMart",
+      "email": "msk-retail@example.com",
+      "country": "Россия",
+      "city": "Москва",
+      "street": "Тверская",
+      "house_number": "15",
+      "supplier": 2,
+      "debt_to_supplier": "75200.00",
+      "products": [
+        1,
+        3,
+        4
+      ],
+      "created_at": "2025-01-13T10:00:00Z"
+    }
+  },
+  {
+    "model": "network.networknode",
+    "pk": 5,
+    "fields": {
+      "type": "entrepreneur",
+      "name": "ИП Сидоров",
+      "email": "sidorov@example.com",
+      "country": "Россия",
+      "city": "Уфа",
+      "street": "Советская",
+      "house_number": "3",
+      "supplier": 3,
+      "debt_to_supplier": "12000.00",
+      "products": [
+        1,
+        5
+      ],
+      "created_at": "2025-01-14T10:00:00Z"
+    }
+  },
+  {
+    "model": "network.networknode",
+    "pk": 6,
+    "fields": {
+      "type": "entrepreneur",
+      "name": "ИП Иванова",
+      "email": "ivanova@example.com",
+      "country": "Россия",
+      "city": "Казань",
+      "street": "Баумана",
+      "house_number": "22",
+      "supplier": 1,
+      "debt_to_supplier": "5400.75",
+      "products": [
+        2,
+        4
+      ],
+      "created_at": "2025-01-15T10:00:00Z"
+    }
+  }
+]
